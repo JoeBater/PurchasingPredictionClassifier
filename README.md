@@ -1,0 +1,2 @@
+# PurchasingPredictionClassifier
+Simple deployment practice
